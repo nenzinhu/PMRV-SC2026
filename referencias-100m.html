@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Referências 100m - PMRV SC</title>
+    <link rel="stylesheet" href="css/inlined.css">
+    <style>
+        :root {
+            --primary: #f97316;
+            --bg: #050505;
+            --surface: #0f0f0f;
+            --text: #ffffff;
+            --border: rgba(245, 130, 32, 0.2);
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', system-ui, sans-serif;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        .search-box {
+            background: var(--surface);
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            margin-bottom: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 15px;
+            align-items: end;
+        }
+        @media (max-width: 600px) {
+            .search-box { grid-template-columns: 1fr; }
+        }
+        .results-container {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .ref-card {
+            background: #151515;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+            transition: transform 0.2s;
+        }
+        .ref-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary);
+        }
+        .ref-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .ref-km {
+            font-size: 18px;
+            font-weight: 900;
+            color: var(--primary);
+        }
+        .ref-desc {
+            font-size: 14px;
+            color: #ddd;
+            line-height: 1.4;
+        }
+        .ref-coords {
+            font-family: monospace;
+            font-size: 11px;
+            color: #888;
+            margin-top: 8px;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .btn-excel {
+            background: #166534 !important;
+            border-color: #15803d !important;
+        }
+        select, input {
+            background: #222;
+            border: 1px solid #444;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            width: 100%;
+        }
+        .btn {
+            cursor: pointer;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: white;
+            font-weight: 700;
+            text-align: center;
+        }
+        .btn-primary { background: var(--primary); color: black; border: none; }
+        .hidden { display: none; }
+        .loading { opacity: 0.6; pointer-events: none; }
+    </style>
+    <!-- SheetJS para exportação Excel -->
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+
+    <div class="header">
+        <h1>📍 Referências de 100 Metros</h1>
+        <p>Base Georreferenciada da Grande Florianópolis - PMRV SC (OpenStreetMap)</p>
+    </div>
+
+    <div class="search-box">
+        <div>
+            <label style="display:block; margin-bottom:5px; font-size:12px; color:var(--primary);">RODOVIA</label>
+            <select id="sel-rodovia">
+                <option value="">Selecione...</option>
+                <option value="SC-281">SC-281</option>
+                <option value="SC-400">SC-400</option>
+                <option value="SC-401">SC-401</option>
+                <option value="SC-402">SC-402</option>
+                <option value="SC-403">SC-403</option>
+                <option value="SC-404">SC-404</option>
+                <option value="SC-405">SC-405</option>
+            </select>
+        </div>
+        <div>
+            <label style="display:block; margin-bottom:5px; font-size:12px; color:var(--primary);">KM (OPCIONAL)</label>
+            <input type="text" id="inp-km" placeholder="Ex: 12.500" inputmode="decimal">
+        </div>
+        <button class="btn btn-primary" id="btn-buscar" onclick="buscar()">CONSULTAR</button>
+    </div>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+        <div id="status-msg" style="font-size: 13px; color: #888;">Selecione os filtros acima.</div>
+        <button id="btn-export" class="btn btn-excel hidden" onclick="exportarExcel()">📊 SALVAR EM EXCEL</button>
+    </div>
+
+    <div id="results" class="results-container"></div>
+
+    <!-- Base de dados de rodovias -->
+    <script src="data/rodovias-florianopolis.js"></script>
+
+    <script>
+        let lastResults = [];
+        let currentRodovia = null;
+
+        async function buscar() {
+            const rodovia = document.getElementById('sel-rodovia').value;
+            const kmStr = document.getElementById('inp-km').value.replace(',', '.');
+            const km = kmStr ? parseFloat(kmStr) : -1;
+            const container = document.getElementById('results');
+            const status = document.getElementById('status-msg');
+            const btnExport = document.getElementById('btn-export');
+            const btnBuscar = document.getElementById('btn-buscar');
+
+            if (!rodovia) {
+                alert('Selecione uma rodovia.');
+                return;
+            }
+
+            btnBuscar.classList.add('loading');
+            btnBuscar.textContent = 'BUSCANDO...';
+            status.innerText = 'Consultando OpenStreetMap...';
+
+            try {
+                const rodoviaData = window.RODOVIAS_GRANDE_FLORIANOPOLIS.rodovias.find(r => r.codigo === rodovia);
+                if (!rodoviaData) {
+                    throw new Error('Rodovia não encontrada na base de dados.');
+                }
+
+                currentRodovia = rodoviaData;
+
+                // Buscar POIs próximos usando Overpass API
+                const pois = await buscarPOIsProximos(rodoviaData, km);
+
+                lastResults = pois;
+                container.innerHTML = '';
+
+                if (pois.length === 0) {
+                    status.innerText = 'Nenhum POI encontrado próximo aos marcos de 100m.';
+                    btnExport.classList.add('hidden');
+                    return;
+                }
+
+                status.innerText = `Encontrados ${pois.length} POIs próximos aos marcos de 100m.`;
+                btnExport.classList.remove('hidden');
+
+                pois.forEach(poi => {
+                    const card = document.createElement('div');
+                    card.className = 'ref-card';
+                    card.innerHTML = `
+                        <div class="ref-header">
+                            <span class="ref-km">${poi.rodovia} KM ${poi.km_label}</span>
+                            <span style="font-size:10px; background:rgba(249,115,22,0.1); padding:4px 8px; border-radius:4px;">${poi.tipo_poi}</span>
+                        </div>
+                        <div class="ref-desc">${poi.name || poi.descricao}</div>
+                        <div class="ref-coords">LAT: ${poi.lat.toFixed(6)} | LON: ${poi.lon.toFixed(6)} | Distância: ${poi.distancia.toFixed(0)}m</div>
+                        <div class="actions">
+                            <button class="btn btn-sm" style="width:100%;" onclick="window.open('https://www.openstreetmap.org/?mlat=${poi.lat}&mlon=${poi.lon}&zoom=18', '_blank')">🗺️ OpenStreetMap</button>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+
+            } catch (error) {
+                console.error('Erro ao buscar:', error);
+                status.innerText = 'Erro ao consultar dados. Tente novamente.';
+                container.innerHTML = '';
+                btnExport.classList.add('hidden');
+            } finally {
+                btnBuscar.classList.remove('loading');
+                btnBuscar.textContent = 'CONSULTAR';
+            }
+        }
+
+        async function buscarPOIsProximos(rodoviaData, kmEspecifico = -1) {
+            const lat = rodoviaData.latitude_centro;
+            const lon = rodoviaData.longitude_centro;
+            const raio = 2000; // 2km ao redor do centro
+
+            // Tipos de POI relevantes para PMRV
+            const tipos = [
+                'amenity=fuel',      // Postos de gasolina
+                'amenity=hospital',  // Hospitais
+                'amenity=police',    // Polícia
+                'amenity=fire_station', // Bombeiros
+                'shop=supermarket',  // Supermercados
+                'shop=convenience',  // Conveniência
+                'amenity=pharmacy',  // Farmácias
+                'amenity=restaurant', // Restaurantes
+                'tourism=hotel'      // Hotéis
+            ];
+
+            const queries = tipos.map(tipo => `node[${tipo}](${lat - 0.02},${lon - 0.02},${lat + 0.02},${lon + 0.02});`).join('');
+
+            const overpassQuery = `
+                [out:json][timeout:25];
+                (
+                    ${queries}
+                );
+                out body;
+                >;
+                out skel qt;
+            `;
+
+            const response = await fetch('https://overpass-api.de/api/interpreter', {
+                method: 'POST',
+                body: overpassQuery
+            });
+
+            if (!response.ok) {
+                throw new Error('Erro na API Overpass');
+            }
+
+            const data = await response.json();
+            const pois = data.elements || [];
+
+            // Filtrar e calcular distâncias
+            const poisComDistancia = pois.map(poi => {
+                const distancia = calcularDistancia(lat, lon, poi.lat, poi.lon);
+                return {
+                    ...poi,
+                    distancia: distancia * 1000, // metros
+                    rodovia: rodoviaData.codigo,
+                    km_label: gerarKmLabel(distancia, kmEspecifico),
+                    tipo_poi: getTipoLabel(poi.tags)
+                };
+            }).filter(poi => poi.distancia <= raio)
+              .sort((a, b) => a.distancia - b.distancia);
+
+            return poisComDistancia.slice(0, 50); // Limitar a 50 resultados
+        }
+
+        function calcularDistancia(lat1, lon1, lat2, lon2) {
+            const R = 6371; // Raio da Terra em km
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
+                      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                      Math.sin(dLon/2) * Math.sin(dLon/2);
+            const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+            return R * c;
+        }
+
+        function gerarKmLabel(distancia, kmEspecifico) {
+            if (kmEspecifico >= 0) {
+                return kmEspecifico.toFixed(3).replace('.', ',');
+            }
+            // Estimativa baseada na distância do centro
+            const kmBase = currentRodovia.km_inicial || 0;
+            const estimativa = kmBase + (distancia * 10); // Aproximação simples
+            return estimativa.toFixed(3).replace('.', ',');
+        }
+
+        function getTipoLabel(tags) {
+            if (tags.amenity === 'fuel') return '⛽ Posto';
+            if (tags.amenity === 'hospital') return '🏥 Hospital';
+            if (tags.amenity === 'police') return '👮 Polícia';
+            if (tags.amenity === 'fire_station') return '🚒 Bombeiros';
+            if (tags.amenity === 'pharmacy') return '💊 Farmácia';
+            if (tags.amenity === 'restaurant') return '🍽️ Restaurante';
+            if (tags.shop === 'supermarket') return '🛒 Supermercado';
+            if (tags.shop === 'convenience') return '🏪 Conveniência';
+            if (tags.tourism === 'hotel') return '🏨 Hotel';
+            return '📍 POI';
+        }
+
+        function exportarExcel() {
+            if (lastResults.length === 0) return;
+
+            const dataToExport = lastResults.map(r => ({
+                'Rodovia': r.rodovia,
+                'KM Estimado': r.km_label,
+                'Tipo': r.tipo_poi,
+                'Nome': r.tags?.name || 'Sem nome',
+                'Latitude': r.lat,
+                'Longitude': r.lon,
+                'Distância (m)': Math.round(r.distancia),
+                'Link OSM': `https://www.openstreetmap.org/?mlat=${r.lat}&mlon=${r.lon}&zoom=18`
+            }));
+
+            const ws = XLSX.utils.json_to_sheet(dataToExport);
+            const wb = XLSX.utils.book_new();
+            XLSX.utils.book_append_sheet(wb, ws, "Referências PMRV");
+
+            const filename = `Referencias_${currentRodovia?.codigo || 'Rodovia'}_OSM.xlsx`;
+            XLSX.writeFile(wb, filename);
+        }
+
+        // Permitir Enter no campo de KM
+        document.getElementById('inp-km').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') buscar();
+        });
+    </script>
+</body>
+</html>

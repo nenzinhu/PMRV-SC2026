@@ -1,0 +1,115 @@
+lat_poi,lon_poi,nome,tipo,rodovia,km,marco,lat_ref,lon_ref
+-27.6134564,-48.6452679,,{'amenity': 'parking_entrance'},SC-281,0.15,000+150,-27.613548,-48.644546
+-27.6136783,-48.646332,Montana Grill,"{'amenity': 'restaurant', 'cuisine': 'barbecue', 'mobile': '+55 48 99840 4931', 'name': 'Montana Grill'}",SC-281,0.3,000+300,-27.61303,-48.645937
+-27.5845633,-48.7155371,Auto Center Coelho,"{'addr:city': 'São José', 'addr:housenumber': '119', 'addr:postcode': '88123-040', 'addr:street': 'Rua Ivo José de Souza', 'addr:suburb': 'Colônia Santana', 'name': 'Auto Center Coelho', 'opening_hours': 'Mo-Fr 00:00-24:00', 'shop': 'car_repair'}",SC-281,8.55,008+550,-27.585045,-48.714759
+-27.4517897,-48.4570268,Polícia Militar de Santa Catarina,"{'amenity': 'police', 'name': 'Polícia Militar de Santa Catarina', 'opening_hours': '24/7', 'operator': 'Polícia Militar do Estado de Santa Catarina', 'operator:short': 'PMSC', 'operator:wikidata': 'Q10351017'}",SC-401,1.95,001+950,-27.451918,-48.457319
+-27.4995985,-48.5110599,Koerich,"{'name': 'Koerich', 'shop': 'furniture'}",SC-401,9.9,009+900,-27.499386,-48.51186
+-27.5071263,-48.5131612,Caixa Econômica Federal,"{'addr:housenumber': '8600', 'addr:street': 'Rodovia José Carlos Daux', 'amenity': 'bank', 'brand': 'Caixa Econômica Federal', 'brand:wikidata': 'Q835283', 'brand:wikipedia': 'pt:Caixa Econômica Federal', 'drive_through': 'no', 'name': 'Caixa Econômica Federal', 'operator': 'Caixa Econômica Federal', 'operator:type': 'public', 'short_name': 'CEF'}",SC-401,10.8,010+800,-27.506525,-48.51383
+-27.5390534,-48.5064548,Miyoshi,"{'amenity': 'restaurant', 'cuisine': 'japanese', 'name': 'Miyoshi'}",SC-401,14.7,014+700,-27.539397,-48.506911
+-27.5534344,-48.4995624,,"{'amenity': 'taxi', 'description': 'Floripa Shopping', 'phone': '+55 48 3238 7367'}",SC-401,16.5,016+500,-27.553022,-48.500094
+-27.5832204,-48.5231614,,"{'amenity': 'bicycle_parking', 'bicycle_parking': 'stands', 'capacity': '3'}",SC-401,21.75,021+750,-27.583592,-48.522872
+-27.5834358,-48.5235445,,{'amenity': 'parking_entrance'},SC-401,21.75,021+750,-27.583592,-48.522872
+-27.5862541,-48.5247826,Farmácia Normal,"{'addr:street': 'Rua Lauro Linhares', 'amenity': 'pharmacy', 'healthcare': 'pharmacy', 'name': 'Farmácia Normal'}",SC-401,22.35,022+350,-27.585673,-48.524983
+-27.5856442,-48.5248493,Clarinda,"{'description': 'moda feminina', 'name': 'Clarinda', 'shop': 'clothes'}",SC-401,22.35,022+350,-27.585673,-48.524983
+-27.5856671,-48.5248576,Monchik's,"{'description': 'sapatos e moda feminina', 'name': ""Monchik's"", 'shop': 'clothes'}",SC-401,22.35,022+350,-27.585673,-48.524983
+-27.586282,-48.5247665,Top-in,"{'description': 'moda feminina', 'name': 'Top-in', 'shop': 'clothes'}",SC-401,22.35,022+350,-27.585673,-48.524983
+-27.5855351,-48.5247725,,{'amenity': 'parking_entrance'},SC-401,22.35,022+350,-27.585673,-48.524983
+-27.5853147,-48.5247586,Inusittá,"{'name': 'Inusittá', 'shop': 'furniture'}",SC-401,22.35,022+350,-27.585673,-48.524983
+-27.6202151,-48.527766,,"{'amenity': 'parking', 'parking': 'street_side'}",SC-401,31.2,031+200,-27.620875,-48.52806
+-27.6247601,-48.5266046,,"{'amenity': 'parking', 'parking': 'street_side'}",SC-401,31.65,031+650,-27.624829,-48.527284
+-27.6362995,-48.5253105,,"{'amenity': 'parking', 'parking': 'street_side'}",SC-401,33.0,033+000,-27.636478,-48.525571
+-27.6826229,-48.513648,3ª CIA/ 4º BPM,"{'addr:street': 'Rodovia Aparício Ramos Cordeiro', 'amenity': 'police', 'name': '3ª CIA/ 4º BPM', 'operator': 'Polícia Militar do Estado de Santa Catarina', 'operator:short': 'PMSC', 'operator:wikidata': 'Q10351017', 'operator:wikipedia': 'pt:Polícia Militar de Santa Catarina'}",SC-401,39.75,039+750,-27.682389,-48.51374
+-27.4484994,-48.4311915,,{'amenity': 'post_office'},SC-403,2.7,002+700,-27.448058,-48.430772
+-27.4475802,-48.4282853,,{'shop': 'convenience'},SC-403,3.0,003+000,-27.447757,-48.427751
+-27.4479803,-48.4268069,Ajoeste,"{'contact:phone': '+55 48 3269-5821', 'name': 'Ajoeste', 'shop': 'car_parts'}",SC-403,3.0,003+000,-27.447757,-48.427751
+-27.4480336,-48.4275141,Auto Center Eletromecânica Ar Condicionado,"{'name': 'Auto Center Eletromecânica Ar Condicionado', 'name:es': 'Auto Center Electro Mecánica Aire Acondicionado', 'shop': 'car_repair'}",SC-403,3.0,003+000,-27.447757,-48.427751
+-27.4377966,-48.4056888,INGLESES Rod. Armando Calil Bulos 020,"{'amenity': 'bus_station', 'bus': 'yes', 'internet_access': 'no', 'name': 'INGLESES Rod. Armando Calil Bulos 020', 'public_transport': 'station'}",SC-403,5.55,005+550,-27.437944,-48.406461
+-27.4381248,-48.4046566,HidroLuz,"{'air_conditioning': 'yes', 'currency:BRL': 'yes', 'image': 'https://hidroluz.net/img/logo.png', 'name': 'HidroLuz', 'opening_hours': 'Mo-Fr 08:00-12:00,13:00-18:00; Sa 08:00-13:00; Su,PH off', 'payment:cash': 'yes', 'payment:credit_cards': 'yes', 'payment:debit_cards': 'yes', 'payment:maestro': 'yes', 'payment:mastercard': 'yes', 'payment:visa': 'yes', 'payment:visa_debit': 'yes', 'payment:visa_electron': 'yes', 'phone': '+55 48 3369-0686', 'shop': 'hardware', 'website': 'https://www.hidroluz.net/'}",SC-403,5.7,005+700,-27.437842,-48.404969
+-27.4376406,-48.405501,Imperios Restaurante,"{'amenity': 'restaurant', 'description': 'Lancheria e Dogueria', 'name': 'Imperios Restaurante'}",SC-403,5.7,005+700,-27.437842,-48.404969
+-27.4375457,-48.4053548,M2 ESTETICA AUTOMOTIVA (Loja 02),"{'amenity': 'car_wash', 'name': 'M2 ESTETICA AUTOMOTIVA (Loja 02)', 'payment:cash': 'yes', 'payment:credit_cards': 'yes', 'payment:debit_cards': 'yes', 'self_service': 'no'}",SC-403,5.7,005+700,-27.437842,-48.404969
+-27.4380119,-48.4013082,Templar Bier,"{'amenity': 'bar', 'name': 'Templar Bier'}",SC-403,6.0,006+000,-27.4377,-48.401934
+-27.4380191,-48.4014718,Eletromar dos Ingleses,"{'name': 'Eletromar dos Ingleses', 'shop': 'hardware'}",SC-403,6.0,006+000,-27.4377,-48.401934
+-27.4379031,-48.402199,,"{'amenity': 'atm', 'brand': 'Sicoob', 'brand:wikidata': 'Q28679754', 'operator': 'Sicoob', 'operator:wikidata': 'Q28679754'}",SC-403,6.0,006+000,-27.4377,-48.401934
+-27.4379152,-48.4024962,Farmácia PreçoPopular,"{'addr:housenumber': '5940', 'addr:street': 'Rodovia Armando Calil Bulos', 'amenity': 'pharmacy', 'healthcare': 'pharmacy', 'name': 'Farmácia PreçoPopular'}",SC-403,6.0,006+000,-27.4377,-48.401934
+-27.4372798,-48.3997213,Banco do Brasil,"{'addr:housenumber': '6201', 'addr:postcode': '88058-001', 'addr:street': 'Rodovia Armando Calil Bulos', 'amenity': 'bank', 'atm': 'yes', 'brand': 'Banco do Brasil', 'brand:wikidata': 'Q610817', 'brand:wikipedia': 'pt:Banco do Brasil', 'contact:phone': '+55 48 3269-6449', 'name': 'Banco do Brasil', 'operator': 'Banco do Brasil', 'operator:short': 'BB', 'operator:type': 'public'}",SC-403,6.15,006+150,-27.437529,-48.40043
+-27.4372986,-48.3997848,Correios Ingleses,"{'addr:housenumber': '6201', 'addr:postcode': '88058-970', 'addr:street': 'Rodovia Armando Calil Bulos', 'amenity': 'post_office', 'brand': 'Correios', 'brand:wikidata': 'Q3375004', 'brand:wikipedia': 'en:Correios', 'name': 'Correios Ingleses', 'opening_hours': 'Mo-Fr 09:00-17:00; Sa,Su,PH off', 'operator': 'Empresa Brasileira de Correios e Telégrafos', 'operator:type': 'public', 'short_name': 'ECT'}",SC-403,6.15,006+150,-27.437529,-48.40043
+-27.4369093,-48.397069,Farmácia Vendramini,"{'addr:street': 'Rodovia Armando Calil Bulos', 'amenity': 'pharmacy', 'dispensing': 'yes', 'drive_through': 'no', 'healthcare': 'pharmacy', 'name': 'Farmácia Vendramini'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4368355,-48.3968425,Clínica Médica Laitano,"{'amenity': 'clinic', 'healthcare': 'clinic', 'name': 'Clínica Médica Laitano'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4371475,-48.3982268,Banco24Horas,"{'amenity': 'atm', 'brand': 'Banco24Horas', 'brand:wikidata': 'Q4854069', 'name': 'Banco24Horas', 'operator': 'Banco 24 Horas', 'operator:type': 'private'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4371538,-48.3982676,Banco do Brasil,"{'amenity': 'atm', 'brand': 'Banco do Brasil', 'brand:wikidata': 'Q610817', 'brand:wikipedia': 'pt:Banco do Brasil', 'name': 'Banco do Brasil', 'operator': 'Banco do Brasil', 'operator:short': 'BB', 'operator:type': 'public', 'operator:wikidata': 'Q610817'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4371661,-48.3983466,Caixa Econômica Federal,"{'amenity': 'atm', 'brand': 'Caixa Econômica Federal', 'brand:wikidata': 'Q835283', 'name': 'Caixa Econômica Federal', 'operator': 'Caixa Econômica Federal', 'operator:short': 'CEF', 'operator:type': 'public', 'operator:wikidata': 'Q835283', 'operator:wikipedia': 'pt:Caixa Econômica Federal'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4371601,-48.3983082,Banrisul,"{'amenity': 'atm', 'brand': 'Banrisul', 'brand:wikidata': 'Q4857098', 'name': 'Banrisul', 'operator': 'Banrisul', 'operator:type': 'public', 'operator:wikidata': 'Q4857098'}",SC-403,6.45,006+450,-27.437188,-48.397423
+-27.4362802,-48.3925106,Colina,"{'name': 'Colina', 'shop': 'supermarket'}",SC-403,6.87,006+870,-27.436311,-48.393316
+-27.4364459,-48.3930774,Doca's,"{'amenity': 'restaurant', 'name': ""Doca's""}",SC-403,6.87,006+870,-27.436311,-48.393316
+-27.435479,-48.3931853,Sabor & Cia Lanches,"{'addr:city': 'Florianópolis', 'addr:housenumber': '86', 'addr:postcode': '88058-500', 'addr:street': 'Rua das Gaivotas', 'addr:suburb': 'Ingleses', 'amenity': 'fast_food', 'contact:instagram': 'saboreciaingleses', 'contact:phone': '+55 48 3879-7967', 'cuisine': 'burger;sandwich;regional', 'description': 'Loja 1', 'name': 'Sabor & Cia Lanches', 'opening_hours': 'Mo-Su 08:00-22:00'}",SC-403,6.87,006+870,-27.436311,-48.393316
+-27.5783684,-48.5102654,Panvel,"{'amenity': 'pharmacy', 'brand': 'Panvel', 'brand:wikidata': 'Q10344254', 'brand:wikipedia': 'pt:Panvel', 'dispensing': 'yes', 'healthcare': 'pharmacy', 'name': 'Panvel'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5783513,-48.5105659,,"{'opening_hours': '24/7', 'shop': 'bakery'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5782928,-48.5106354,,{'amenity': 'car_wash'},SC-404,0.6,000+600,-27.577993,-48.50988
+-27.578753,-48.5102333,Deli Itacorubi,"{'amenity': 'cafe', 'name': 'Deli Itacorubi'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5787048,-48.5104207,Sushic Express,"{'amenity': 'restaurant', 'cuisine': 'japanese', 'name': 'Sushic Express'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5773742,-48.5093071,Hospital Vilson Pedro Kleinubing,"{'amenity': 'hospital', 'healthcare': 'hospital', 'name': 'Hospital Vilson Pedro Kleinubing'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5773076,-48.5092977,Ambulatório Doutor Alfredo Daura Jorge,"{'amenity': 'clinic', 'healthcare': 'clinic', 'name': 'Ambulatório Doutor Alfredo Daura Jorge'}",SC-404,0.6,000+600,-27.577993,-48.50988
+-27.5894034,-48.4947668,Gelateria Mondi,"{'addr:city': 'Florianópolis', 'addr:housenumber': '2971', 'addr:postcode': '88034-102', 'addr:street': 'Rodovia Amaro Antônio Vieira', 'addr:suburb': 'Itacorubi', 'amenity': 'ice_cream', 'name': 'Gelateria Mondi', 'opening_hours': 'Mo-Su 12:00-22:00', 'phone': '+55 48 3733 7612'}",SC-404,2.7,002+700,-27.590083,-48.49522
+-27.5996239,-48.4885776,Escola Sarapiquá,"{'addr:housenumber': '3855', 'addr:postcode': '88062-001', 'addr:street': 'Rodovia Admar Gonzaga', 'amenity': 'school', 'contact:email': 'atendimento@sarapiqua.com.br', 'contact:phone': '+55 48 3334-3767', 'contact:website': 'http://sarapiqua.com', 'name': 'Escola Sarapiquá'}",SC-404,3.9,003+900,-27.599201,-48.489222
+-27.6584789,-48.5046516,,{'shop': 'car'},SC-405,2.25,002+250,-27.658353,-48.505625
+-27.661132,-48.5016683,Estela,"{'amenity': 'pharmacy', 'healthcare': 'pharmacy', 'name': 'Estela'}",SC-405,2.7,002+700,-27.660615,-48.50231
+-27.6617676,-48.5019007,Pizzaria Estrela,"{'amenity': 'restaurant', 'cuisine': 'pizza', 'delivery': 'yes', 'name': 'Pizzaria Estrela', 'smoking': 'no'}",SC-405,3.0,003+000,-27.662511,-48.501975
+-27.6665075,-48.5034773,,"{'access': 'yes', 'amenity': 'motorcycle_parking'}",SC-405,3.45,003+450,-27.66628,-48.503244
+-27.6663119,-48.5031895,,"{'amenity': 'bicycle_parking', 'capacity': '4', 'covered': 'no', 'description': 'paraciclo de guidon'}",SC-405,3.45,003+450,-27.66628,-48.503244
+-27.6663971,-48.503575,,{'amenity': 'taxi'},SC-405,3.45,003+450,-27.66628,-48.503244
+-27.6666117,-48.5034541,,"{'access': 'yes', 'amenity': 'bicycle_parking', 'bicycle_parking': 'stands', 'covered': 'no'}",SC-405,3.45,003+450,-27.66628,-48.503244
+-27.6658818,-48.5023683,Subway,"{'amenity': 'fast_food', 'brand': 'Subway', 'brand:wikidata': 'Q244457', 'brand:wikipedia': 'en:Subway (restaurant)', 'cuisine': 'sandwich', 'name': 'Subway', 'takeaway': 'yes'}",SC-405,3.45,003+450,-27.66628,-48.503244
+-27.6727595,-48.5067057,Progresso,"{'building': 'yes', 'name': 'Progresso', 'shop': 'supermarket'}",SC-405,4.2,004+200,-27.672056,-48.506243
+-27.690763,-48.5100171,Mercado RP,"{'name': 'Mercado RP', 'shop': 'convenience'}",SC-405,6.45,006+450,-27.691493,-48.510405
+-27.6970733,-48.5111397,Mercado da Hora,"{'name': 'Mercado da Hora', 'opening_hours': 'Mo-Sa 07:00-21:00; Su 07:00-22:00', 'phone': '+55 48 3338-1130', 'shop': 'convenience'}",SC-405,7.05,007+050,-27.696848,-48.51087
+-27.6969788,-48.5109906,VMotos,"{'addr:city': 'Florianópolis', 'addr:housenumber': '3992', 'addr:postcode': '88065-000', 'addr:street': 'Rodovia Francisco Magno Vieira', 'addr:suburb': 'Campeche', 'contact:phone': '+55 48 99963-3060', 'email': 'vmotosfloripa@gmail.com', 'name': 'VMotos', 'opening_hours': 'Mo-Sa 08:00-18:00', 'shop': 'motorcycle'}",SC-405,7.05,007+050,-27.696848,-48.51087
+-27.7012293,-48.5097682,Colégio Campeche,"{'amenity': 'school', 'name': 'Colégio Campeche'}",SC-405,7.65,007+650,-27.701967,-48.510114
+-27.7060736,-48.5088807,Gulla's,"{'amenity': 'fast_food', 'cuisine': 'burger', 'name': ""Gulla's""}",SC-405,8.168,008+168,-27.706438,-48.508657
+-27.7065592,-48.5085859,Padaria Engenho dos Pães,"{'name': 'Padaria Engenho dos Pães', 'shop': 'bakery'}",SC-405,8.168,008+168,-27.706438,-48.508657
+-27.7066553,-48.5087576,Pizzaria Sta Edwiges,"{'amenity': 'restaurant', 'cuisine': 'pizza', 'name': 'Pizzaria Sta Edwiges'}",SC-405,8.168,008+168,-27.706438,-48.508657
+-27.4412835,-48.4021792,Estrela,"{'name': 'Estrela', 'shop': 'bakery'}",SC-406,0.6,000+600,-27.441138,-48.402315
+-27.4505816,-48.4046398,Farmácia Confiança,"{'addr:street': 'Rodovia João Gualberto Soares', 'amenity': 'pharmacy', 'dispensing': 'yes', 'healthcare': 'pharmacy', 'name': 'Farmácia Confiança', 'phone': '+55 48 3282 5542'}",SC-406,1.65,001+650,-27.450386,-48.404298
+-27.4567654,-48.4050343,Zero Grau,"{'addr:housenumber': '1977', 'addr:street': 'Rodovia João Gualberto Soares', 'name': 'Zero Grau', 'name:es': 'Zero Grau Aire Acondicionado Automóvil', 'opening_hours': '24/7', 'phone': '+55 48 3369-9543', 'shop': 'car_repair'}",SC-406,2.4,002+400,-27.457063,-48.405039
+-27.4698633,-48.4101823,Farmácias São João,"{'amenity': 'pharmacy', 'healthcare': 'pharmacy', 'name': 'Farmácias São João'}",SC-406,3.9,003+900,-27.46915,-48.409763
+-27.4728087,-48.4172866,Hortifruti,"{'name': 'Hortifruti', 'shop': 'supermarket'}",SC-406,4.8,004+800,-27.472492,-48.416693
+-27.4790713,-48.4186584,Diferencial Studio Funcional e Pilates,"{'addr:postcode': '88060-000', 'addr:street': 'Rodovia João Gualberto Soares', 'addr:suburb': 'Rio Vermelho', 'leisure': 'fitness_centre', 'mobile': '+55 48 99914 3101', 'name': 'Diferencial Studio Funcional e Pilates', 'phone': '+55 48 3733 4314', 'sport': 'pilates'}",SC-406,5.55,005+550,-27.478854,-48.418868
+-27.4786021,-48.4183892,Pratique,"{'leisure': 'fitness_centre', 'name': 'Pratique'}",SC-406,5.55,005+550,-27.478854,-48.418868
+-27.4966318,-48.419647,Farmácia PreçoPopular,"{'addr:housenumber': '6671', 'addr:street': 'Rodovia João Gualberto Soares', 'amenity': 'pharmacy', 'branch': 'PP Fpolis Rio Vermelho', 'dispensing': 'yes', 'drive_through': 'no', 'healthcare': 'pharmacy', 'name': 'Farmácia PreçoPopular', 'opening_hours': 'Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su,PH 09:00-20:00', 'phone': '+55 48 3233 8699', 'website': 'https://www.precopopular.com.br/'}",SC-406,7.5,007+500,-27.495912,-48.419937
+-27.5263528,-48.4263505,,{'amenity': 'parking'},SC-406,11.25,011+250,-27.526279,-48.425996
+-27.5896132,-48.435804,Café Hospedagem,"{'addr:street': 'Rodovia Jornalista Manoel de Menezes', 'addr:suburb': 'Barra da Lagoa', 'amenity': 'restaurant', 'name': 'Café Hospedagem'}",SC-406,18.75,018+750,-27.589812,-48.436167
+-27.6031098,-48.4352371,,"{'amenity': 'parking', 'parking': 'surface'}",SC-406,20.25,020+250,-27.602651,-48.435776
+-27.6086717,-48.441917,Bar do Boni,"{'amenity': 'pub', 'name': 'Bar do Boni'}",SC-406,21.3,021+300,-27.608445,-48.440936
+-27.6094825,-48.4433871,Al Baleeira,"{'amenity': 'restaurant', 'cuisine': 'fish;seafood', 'internet_access': 'wlan', 'name': 'Al Baleeira'}",SC-406,21.75,021+750,-27.610024,-48.443699
+-27.6094501,-48.4432152,Leka,"{'amenity': 'restaurant', 'cuisine': 'fish;seafood', 'internet_access': 'wlan', 'name': 'Leka'}",SC-406,21.75,021+750,-27.610024,-48.443699
+-27.6095484,-48.4450911,Ilha Formosa,"{'amenity': 'restaurant', 'name': 'Ilha Formosa'}",SC-406,21.9,021+900,-27.609776,-48.4451
+-27.6095856,-48.4459357,Saragaça,"{'amenity': 'restaurant', 'name': 'Saragaça'}",SC-406,21.9,021+900,-27.609776,-48.4451
+-27.6095649,-48.4453488,Peixe Frito,"{'addr:street': 'Avenida das Rendeiras', 'amenity': 'bar', 'name': 'Peixe Frito', 'source': 'microsoft/BuildingFootprints'}",SC-406,21.9,021+900,-27.609776,-48.4451
+-27.608561,-48.4525877,,"{'amenity': 'taxi', 'capacity': '2', 'description': '""ponto livre""', 'opening_hours': '23:00-06:00'}",SC-406,22.65,022+650,-27.608537,-48.452101
+-27.608376,-48.453926,John Bull Layback,"{'addr:housenumber': '1046', 'addr:postcode': '88062-400', 'addr:street': 'Avenida das Rendeiras', 'addr:suburb': 'Lagoa da Conceição', 'air_conditioning': 'yes', 'amenity': 'bar', 'contact:instagram': 'https://www.instagram.com/johnbullfloripa/', 'min_age': '18', 'name': 'John Bull Layback', 'opening_hours': 'Fr 22:00-23:59,Sa 00:00-04:00,22:00-23:59,Su 00:00-04:00; PH -1 day 22:00-23:59; PH -1 day 00:00-04:00; PH off', 'payment:cash': 'yes', 'payment:credit_cards': 'yes', 'payment:debit_cards': 'yes', 'website': 'https://johnbullfloripa.com.br/'}",SC-406,22.8,022+800,-27.608289,-48.453501
+-27.6079555,-48.4570616,Forneria Conceição,"{'addr:housenumber': '732', 'addr:postcode': '88072-400', 'addr:street': 'Avenida das Rendeiras', 'amenity': 'fast_food', 'contact:instagram': 'https://www.instagram.com/forneriaconceicao/', 'cuisine': 'pizza', 'delivery': 'only', 'mobile': '+55 48 99800 0050', 'name': 'Forneria Conceição', 'phone': '+55 48 3206 8378', 'takeaway': 'only'}",SC-406,23.1,023+100,-27.607794,-48.456302
+-27.6067737,-48.4623671,Marquês da Lagoa,"{'amenity': 'restaurant', 'name': 'Marquês da Lagoa'}",SC-406,23.7,023+700,-27.606802,-48.461903
+-27.6071593,-48.4620328,Tropicália Hostel,"{'addr:housenumber': '58', 'addr:street': 'Rua Vereador Osni Ortiga', 'name': 'Tropicália Hostel', 'name:pt': 'Tropicália Hostel', 'tourism': 'hostel'}",SC-406,23.7,023+700,-27.606802,-48.461903
+-27.6313505,-48.4721535,Cordeiro,"{'addr:housenumber': '3058', 'addr:street': 'Rua Vereador Osni Ortiga', 'addr:suburb': 'Lagoa da Conceição', 'air_conditioning': 'yes', 'amenity': 'restaurant', 'name': 'Cordeiro'}",SC-406,26.85,026+850,-27.630605,-48.47178
+-27.6325919,-48.4719651,Lavacar do Gelson,"{'addr:street': 'Rua Laurindo Januário da Silveira', 'amenity': 'car_wash', 'name': 'Lavacar do Gelson'}",SC-406,27.0,027+000,-27.631885,-48.471832
+-27.6325365,-48.4718013,Calde de Cana,"{'amenity': 'fast_food', 'name': 'Calde de Cana'}",SC-406,27.0,027+000,-27.631885,-48.471832
+-27.6325143,-48.4720455,,{'shop': 'convenience'},SC-406,27.0,027+000,-27.631885,-48.471832
+-27.6324819,-48.4721654,,"{'organic': 'only', 'shop': 'supermarket'}",SC-406,27.0,027+000,-27.631885,-48.471832
+-27.6321928,-48.4724815,,"{'organic': 'only', 'shop': 'supermarket'}",SC-406,27.0,027+000,-27.631885,-48.471832
+-27.6406133,-48.4748433,,{'shop': 'convenience'},SC-406,28.05,028+050,-27.640553,-48.474843
+-27.6406846,-48.4748768,,"{'amenity': 'fast_food', 'cuisine': 'hot_dog'}",SC-406,28.05,028+050,-27.640553,-48.474843
+-27.6414283,-48.4748921,,"{'leisure': 'fitness_centre', 'sport': 'yoga'}",SC-406,28.05,028+050,-27.640553,-48.474843
+-27.6464844,-48.4784808,,{'amenity': 'restaurant'},SC-406,28.8,028+800,-27.646439,-48.477961
+-27.6458786,-48.4780731,,{'amenity': 'fast_food'},SC-406,28.8,028+800,-27.646439,-48.477961
+-27.6466951,-48.478605,,{'shop': 'convenience'},SC-406,28.8,028+800,-27.646439,-48.477961
+-27.6483617,-48.4790379,,{'amenity': 'restaurant'},SC-406,28.95,028+950,-27.647548,-48.478791
+-27.6482852,-48.4790368,,{'amenity': 'fast_food'},SC-406,28.95,028+950,-27.647548,-48.478791
+-27.6505392,-48.478571,,{'shop': 'butcher'},SC-406,29.25,029+250,-27.650061,-48.479128
+-27.651195,-48.4786931,,{'amenity': 'restaurant'},SC-406,29.4,029+400,-27.651347,-48.479163
+-27.6513411,-48.4787749,Açaí,"{'amenity': 'fast_food', 'name': 'Açaí'}",SC-406,29.4,029+400,-27.651347,-48.479163
+-27.6514599,-48.4790632,,{'shop': 'tyres'},SC-406,29.4,029+400,-27.651347,-48.479163
+-27.6513138,-48.4790337,,{'shop': 'convenience'},SC-406,29.4,029+400,-27.651347,-48.479163
+-27.6520297,-48.4785174,Personal Farma,"{'addr:housenumber': '2695', 'addr:postcode': '88048-300', 'addr:street': 'Rodovia Doutor Antônio Luiz Moura Gonzaga', 'addr:suburb': 'Rio Tavares', 'amenity': 'pharmacy', 'dispensing': 'yes', 'drive_through': 'no', 'healthcare': 'pharmacy', 'mobile': '+55 48 99989 4461', 'name': 'Personal Farma'}",SC-406,29.4,029+400,-27.651347,-48.479163
+-27.6539089,-48.4804877,,{'amenity': 'fast_food'},SC-406,29.7,029+700,-27.653547,-48.480091
+-27.7790847,-48.5072367,Bar e Restaurante Silva,"{'addr:housenumber': '9165', 'addr:street': 'Rodovia Francisco Thomaz dos Santos', 'amenity': 'restaurant', 'name': 'Bar e Restaurante Silva'}",SC-406,46.8,046+800,-27.778805,-48.507209
+-27.7805189,-48.5075118,D'Ruts,"{'alt_name': 'Druts', 'amenity': 'fast_food', 'cuisine': 'açai', 'name': ""D'Ruts""}",SC-406,46.921,046+921,-27.779944,-48.507533
+-27.491549,-48.6741341,,{'amenity': 'parking'},SC-407,2.1,002+100,-27.49175,-48.673826
